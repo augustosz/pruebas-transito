@@ -1,0 +1,982 @@
+[
+  {
+    "id": 1,
+    "categoria": "Velocidades",
+    "pregunta": "¿Cuál es la velocidad máxima permitida para motos en rutas nacionales de doble vía sin separador?",
+    "opciones": ["100 km/h", "110 km/h", "120 km/h", "80 km/h"],
+    "correcta": 1,
+    "explicacion": "En rutas nacionales de doble vía sin separador central la velocidad máxima para motos es 110 km/h (Ley Nacional de Tránsito 24.449, art. 51)."
+  },
+  {
+    "id": 2,
+    "categoria": "Velocidades",
+    "pregunta": "¿Cuál es la velocidad máxima en zona urbana para motos?",
+    "opciones": ["40 km/h", "50 km/h", "60 km/h", "70 km/h"],
+    "correcta": 1,
+    "explicacion": "En zona urbana la velocidad máxima general es 50 km/h, salvo señalización que indique otra."
+  },
+  {
+    "id": 3,
+    "categoria": "Velocidades",
+    "pregunta": "¿Cuál es la velocidad máxima en zona semiurbana (accesos a ciudades)?",
+    "opciones": ["60 km/h", "70 km/h", "80 km/h", "90 km/h"],
+    "correcta": 2,
+    "explicacion": "En zona semiurbana la velocidad máxima es 80 km/h. Esta zona incluye accesos y avenidas de alta velocidad fuera del casco urbano."
+  },
+  {
+    "id": 4,
+    "categoria": "Velocidades",
+    "pregunta": "En el Túnel Subfluvial Uranga-Sylvestre Begnis (Entre Ríos – Santa Fe), ¿cuál es la velocidad máxima para motos?",
+    "opciones": ["40 km/h", "50 km/h", "60 km/h", "80 km/h"],
+    "correcta": 1,
+    "explicacion": "La velocidad máxima dentro del Túnel Subfluvial es de 50 km/h. Además, las motos deben circular con las luces encendidas obligatoriamente."
+  },
+  {
+    "id": 5,
+    "categoria": "Velocidades",
+    "pregunta": "¿Cuál es la velocidad máxima para motos en autopistas?",
+    "opciones": ["110 km/h", "120 km/h", "130 km/h", "150 km/h"],
+    "correcta": 2,
+    "explicacion": "En autopistas la velocidad máxima para motos y automóviles es 130 km/h según la Ley 24.449, art. 51."
+  },
+  {
+    "id": 6,
+    "categoria": "Velocidades",
+    "pregunta": "¿Cuál es la velocidad máxima en semiautopistas para motos?",
+    "opciones": ["100 km/h", "110 km/h", "120 km/h", "130 km/h"],
+    "correcta": 1,
+    "explicacion": "En semiautopistas (similar a autopista pero con cruces a nivel) la velocidad máxima para motos es 110 km/h."
+  },
+  {
+    "id": 7,
+    "categoria": "Velocidades",
+    "pregunta": "¿Cuál es la velocidad máxima en calles urbanas sin señalización específica?",
+    "opciones": ["40 km/h", "50 km/h", "60 km/h", "30 km/h"],
+    "correcta": 1,
+    "explicacion": "En calles urbanas sin señalización específica la velocidad máxima es 50 km/h. En avenidas puede ser hasta 60 km/h si está señalizado."
+  },
+  {
+    "id": 8,
+    "categoria": "Velocidades",
+    "pregunta": "¿A qué velocidad precautoria máxima debés cruzar una bocacalle sin semáforo?",
+    "opciones": ["10 km/h", "20 km/h", "30 km/h", "A la mitad de tu velocidad actual"],
+    "correcta": 2,
+    "explicacion": "Al cruzar una bocacalle sin semáforo debés reducir la velocidad a no más de 30 km/h y verificar que esté despejada antes de avanzar (art. 50 Ley 24.449)."
+  },
+  {
+    "id": 9,
+    "categoria": "Velocidades",
+    "pregunta": "¿Cuál es la velocidad máxima permitida al cruzar un paso a nivel (vías de tren) sin barreras ni semáforos?",
+    "opciones": ["10 km/h", "20 km/h", "30 km/h", "40 km/h"],
+    "correcta": 1,
+    "explicacion": "La velocidad máxima en pasos a nivel sin barreras es 20 km/h. Además es obligatorio detenerse, mirar a ambos lados y asegurarse de que no haya trenes."
+  },
+  {
+    "id": 10,
+    "categoria": "Velocidades",
+    "pregunta": "¿Cuál es la velocidad máxima para motos en rutas cuando atraviesan zonas urbanas?",
+    "opciones": ["50 km/h", "60 km/h", "80 km/h", "100 km/h"],
+    "correcta": 1,
+    "explicacion": "Cuando una ruta atraviesa una zona urbana, la velocidad máxima se reduce a 60 km/h, salvo señalización en contrario (art. 51 Ley 24.449)."
+  },
+  {
+    "id": 11,
+    "categoria": "Velocidades",
+    "pregunta": "¿Cuál es la velocidad máxima en avenidas urbanas?",
+    "opciones": ["50 km/h", "60 km/h", "70 km/h", "80 km/h"],
+    "correcta": 1,
+    "explicacion": "En avenidas urbanas la velocidad máxima general es 60 km/h, salvo señalización que indique otra cosa."
+  },
+  {
+    "id": 12,
+    "categoria": "Documentación",
+    "pregunta": "¿Qué documentos debe llevar un motociclista al circular?",
+    "opciones": [
+      "Solo el registro de conducir",
+      "Registro de conducir y cédula del vehículo",
+      "Registro, cédula, seguro vigente y VTV (si aplica)",
+      "DNI y registro"
+    ],
+    "correcta": 2,
+    "explicacion": "El conductor debe llevar: licencia de conducir habilitante, cédula verde o azul del vehículo, comprobante de seguro obligatorio vigente, y VTV si el vehículo tiene más de 3 años."
+  },
+  {
+    "id": 13,
+    "categoria": "Documentación",
+    "pregunta": "¿Desde qué antigüedad el vehículo requiere VTV en Entre Ríos?",
+    "opciones": ["1 año desde la primera patente", "2 años", "3 años", "5 años"],
+    "correcta": 2,
+    "explicacion": "En Entre Ríos, los vehículos están obligados a tener VTV a partir de los 3 años desde la fecha de primera patentamiento."
+  },
+  {
+    "id": 14,
+    "categoria": "Documentación",
+    "pregunta": "¿Qué datos contiene la licencia de conducir según la Ley 24.449?",
+    "opciones": [
+      "Solo nombre, foto y categoría",
+      "Número de matrícula o DNI, nombre, fecha de nacimiento, foto, domicilio, categoría, grupo sanguíneo y voluntad de donación",
+      "Solo DNI, nombre y categoría",
+      "DNI, nombre y fecha de vencimiento"
+    ],
+    "correcta": 1,
+    "explicacion": "La licencia debe contener: matrícula o DNI, nombre, fecha de nacimiento, foto, domicilio, firma, clase de licencia, grupo sanguíneo, fecha de otorgamiento y vencimiento, y voluntad de ser donante de órganos (art. 15 Ley 24.449)."
+  },
+  {
+    "id": 15,
+    "categoria": "Documentación",
+    "pregunta": "¿El seguro obligatorio (SORC) es de carácter…?",
+    "opciones": ["Voluntario", "Obligatorio", "Solo obligatorio para motos de más de 150cc", "Solo necesario en rutas"],
+    "correcta": 1,
+    "explicacion": "El Seguro Obligatorio de Responsabilidad Civil (SORC) es de carácter obligatorio para todo vehículo que circula en la vía pública, sin excepción."
+  },
+  {
+    "id": 16,
+    "categoria": "Equipamiento",
+    "pregunta": "¿El uso de casco es obligatorio para el conductor de la moto?",
+    "opciones": [
+      "Solo en rutas",
+      "Solo en ciudad",
+      "Siempre, en todo tipo de vía",
+      "Solo de noche"
+    ],
+    "correcta": 2,
+    "explicacion": "El casco homologado es obligatorio para conductor y acompañante en todo momento y en cualquier tipo de vía, sin excepciones."
+  },
+  {
+    "id": 17,
+    "categoria": "Equipamiento",
+    "pregunta": "¿Qué otro elemento de seguridad es obligatorio para circular en moto en Entre Ríos?",
+    "opciones": [
+      "Guantes de cuero",
+      "Chaleco reflectante",
+      "Botas de seguridad",
+      "Rodilleras"
+    ],
+    "correcta": 1,
+    "explicacion": "En Entre Ríos el chaleco o brazalete reflectante es obligatorio además del casco. En rutas también se exige circular con luces bajas encendidas."
+  },
+  {
+    "id": 18,
+    "categoria": "Equipamiento",
+    "pregunta": "¿Está permitido circular en moto de noche sin luz reglamentaria?",
+    "opciones": [
+      "Sí, si hay luz urbana suficiente",
+      "No, la luz es obligatoria siempre",
+      "Solo en ruta es obligatorio",
+      "Sí, si la velocidad es menor a 30 km/h"
+    ],
+    "correcta": 1,
+    "explicacion": "La luz (delantera y trasera) es obligatoria siempre. En rutas y el Túnel Subfluvial se exige circular con luces incluso de día."
+  },
+  {
+    "id": 19,
+    "categoria": "Equipamiento",
+    "pregunta": "¿Es obligatorio el espejo retrovisor en las motos?",
+    "opciones": [
+      "No, es opcional",
+      "Sí, y su ausencia constituye una infracción",
+      "Solo si se transporta acompañante",
+      "Solo en rutas"
+    ],
+    "correcta": 1,
+    "explicacion": "El espejo retrovisor es obligatorio en motocicletas. Circular sin él es una infracción a las normas de equipamiento obligatorio del vehículo."
+  },
+  {
+    "id": 20,
+    "categoria": "Equipamiento",
+    "pregunta": "¿Qué profundidad mínima de dibujo deben tener los neumáticos de una moto para circular?",
+    "opciones": ["1 mm", "1,6 mm", "2 mm", "3 mm"],
+    "correcta": 1,
+    "explicacion": "La profundidad mínima del dibujo del neumático es de 1,6 mm. Por debajo de ese valor el agarre en mojado es insuficiente y el vehículo no puede circular legalmente."
+  },
+  {
+    "id": 21,
+    "categoria": "Equipamiento",
+    "pregunta": "¿Cuáles son ejemplos de seguridad ACTIVA de un vehículo?",
+    "opciones": [
+      "Cinturón de seguridad, airbag, apoya cabezas",
+      "Sistema de frenos, luces, bocina, dirección",
+      "Carrocería auto portante y paragolpes",
+      "Solo el sistema ABS"
+    ],
+    "correcta": 1,
+    "explicacion": "La seguridad activa son todos los elementos que ayudan a evitar el accidente: frenos, luces, dirección, bocina. La seguridad pasiva (cinturón, airbag) entra en juego una vez producido el siniestro."
+  },
+  {
+    "id": 22,
+    "categoria": "Equipamiento",
+    "pregunta": "¿Cuáles son ejemplos de seguridad PASIVA de un vehículo?",
+    "opciones": [
+      "Sistema de frenos, luces y bocina",
+      "Cinturón de seguridad, airbag, apoya cabezas, carrocería autoportante",
+      "Espejos retrovisores y limpiaparabrisas",
+      "Solo el casco en el caso de las motos"
+    ],
+    "correcta": 1,
+    "explicacion": "La seguridad pasiva son los elementos que minimizan daños una vez producido el siniestro: cinturón, airbag, apoya cabezas, paragolpes, carrocería autoportante. En motos, el casco es el principal elemento de seguridad pasiva."
+  },
+  {
+    "id": 23,
+    "categoria": "Prioridades",
+    "pregunta": "En una bocacalle sin señalización, ¿quién tiene prioridad de paso?",
+    "opciones": [
+      "El que circula más rápido",
+      "El vehículo que viene por la derecha",
+      "El vehículo más grande",
+      "El que llegó primero"
+    ],
+    "correcta": 1,
+    "explicacion": "En intersecciones sin señalización ni semáforo, tiene prioridad el vehículo que circula por la derecha (regla de la derecha). Art. 41 Ley 24.449."
+  },
+  {
+    "id": 24,
+    "categoria": "Prioridades",
+    "pregunta": "¿Quién tiene prioridad de paso frente a una ambulancia con sirena y balizas encendidas?",
+    "opciones": [
+      "El que tiene luz verde en el semáforo",
+      "La ambulancia siempre",
+      "El que circula por avenida",
+      "Ambos deben detenerse"
+    ],
+    "correcta": 1,
+    "explicacion": "Los vehículos de emergencia (ambulancias, bomberos, policía) con sirena y balizas tienen prioridad absoluta. Todos deben cederles el paso y orillarse."
+  },
+  {
+    "id": 25,
+    "categoria": "Prioridades",
+    "pregunta": "En una rotonda (giratoria), ¿quién tiene prioridad?",
+    "opciones": [
+      "El que ingresa a la rotonda",
+      "El que ya está circulando dentro de la rotonda",
+      "El vehículo mayor",
+      "El que viene por la izquierda"
+    ],
+    "correcta": 1,
+    "explicacion": "Dentro de la rotonda circula quien ya está en ella. El que quiere ingresar debe ceder el paso a los vehículos que ya circulan en el interior."
+  },
+  {
+    "id": 26,
+    "categoria": "Prioridades",
+    "pregunta": "¿Los vehículos que circulan por una semiautopista tienen prioridad sobre los que ingresan?",
+    "opciones": [
+      "No, rige la regla de la derecha",
+      "Sí, siempre tienen prioridad",
+      "Solo si llevan carga",
+      "Depende de la señalización"
+    ],
+    "correcta": 1,
+    "explicacion": "Los vehículos que ya circulan por una semiautopista tienen prioridad. Antes de ingresar o cruzarla, el conductor que viene de una vía secundaria debe detenerse y ceder el paso (art. 41 Ley 24.449)."
+  },
+  {
+    "id": 27,
+    "categoria": "Prioridades",
+    "pregunta": "¿Quién tiene prioridad entre la moto que sale del estacionamiento y la que ya circula por la calle?",
+    "opciones": [
+      "La que sale del estacionamiento",
+      "La que circula por la calle",
+      "Ninguna, deben negociar",
+      "La de mayor cilindrada"
+    ],
+    "correcta": 1,
+    "explicacion": "El vehículo que circula por la vía tiene siempre prioridad sobre el que ingresa desde un estacionamiento, una entrada de garaje o una vía secundaria."
+  },
+  {
+    "id": 28,
+    "categoria": "Prioridades",
+    "pregunta": "En una calle sin demarcación de senda peatonal, ¿tiene prioridad el peatón en la intersección?",
+    "opciones": [
+      "El vehículo, porque no hay senda",
+      "El peatón siempre tiene prioridad en las intersecciones",
+      "Depende de quién llegó primero",
+      "El peatón solo tiene prioridad si hay semáforo"
+    ],
+    "correcta": 1,
+    "explicacion": "En toda intersección, aunque no haya senda peatonal demarcada, se considera que la prolongación de la acera es paso de peatones. El conductor debe cederles el paso."
+  },
+  {
+    "id": 29,
+    "categoria": "Prioridades",
+    "pregunta": "Al desembocar de una vía de tierra a una pavimentada, ¿quién tiene prioridad?",
+    "opciones": [
+      "El que viene de la vía de tierra",
+      "El que circula por la vía pavimentada",
+      "El que va más rápido",
+      "Rige siempre la regla de la derecha"
+    ],
+    "correcta": 1,
+    "explicacion": "Al desembocar de una vía de tierra a una pavimentada, el vehículo que viene de la vía de tierra debe ceder el paso a los que circulan por la calzada pavimentada (art. 41 Ley 24.449)."
+  },
+  {
+    "id": 30,
+    "categoria": "Prioridades",
+    "pregunta": "Según la Ley 24.449, ¿cuál es el orden de jerarquía entre autoridad de tránsito, señales y normas legales?",
+    "opciones": [
+      "Normas legales > señales > autoridad de tránsito",
+      "Autoridad de tránsito > señales > normas legales",
+      "Señales > autoridad > normas legales",
+      "Todos tienen igual jerarquía"
+    ],
+    "correcta": 1,
+    "explicacion": "El orden correcto es: 1° la autoridad de tránsito (agente presente), 2° las señales viales, 3° las normas legales. Si un policía indica avanzar con semáforo en rojo, se obedece al policía (art. 36 Ley 24.449)."
+  },
+  {
+    "id": 31,
+    "categoria": "Alcoholemia",
+    "pregunta": "¿Cuál es el límite de alcoholemia permitido para conductores de motos mayores de edad?",
+    "opciones": ["0,5 g/l", "0,3 g/l", "0,2 g/l", "0,0 g/l"],
+    "correcta": 0,
+    "explicacion": "El límite general es 0,5 g/l de alcohol en sangre. Para conductores de motos menores de 21 años el límite es cero (0,0 g/l)."
+  },
+  {
+    "id": 32,
+    "categoria": "Alcoholemia",
+    "pregunta": "¿Cuál es el límite de alcoholemia para motociclistas menores de 21 años?",
+    "opciones": ["0,5 g/l", "0,3 g/l", "0,2 g/l", "0,0 g/l"],
+    "correcta": 3,
+    "explicacion": "Para conductores de motos menores de 21 años el límite es cero absoluto: 0,0 g/l de alcohol en sangre."
+  },
+  {
+    "id": 33,
+    "categoria": "Alcoholemia",
+    "pregunta": "¿La negativa a realizar una prueba de alcoholemia constituye una infracción?",
+    "opciones": [
+      "No, es un derecho del conductor negarse",
+      "Solo si ya cometió otra infracción",
+      "Sí, siempre es una infracción negarse",
+      "Solo si lo pide un juez"
+    ],
+    "correcta": 2,
+    "explicacion": "Negarse a realizar el test de alcoholemia constituye siempre una infracción. Todo conductor está obligado a someterse a las pruebas que determine la autoridad de aplicación (art. 48 Ley 24.449)."
+  },
+  {
+    "id": 34,
+    "categoria": "Alcoholemia",
+    "pregunta": "¿Se puede arrestar a una persona por conducir en estado de intoxicación alcohólica?",
+    "opciones": [
+      "No, solo se le labra un acta",
+      "Sí",
+      "Solo si causó un accidente",
+      "Solo si supera 1,0 g/l"
+    ],
+    "correcta": 1,
+    "explicacion": "Sí. Conducir en estado de intoxicación alcohólica puede derivar en arresto. Además, se le puede retener la licencia al conductor."
+  },
+  {
+    "id": 35,
+    "categoria": "Alcoholemia",
+    "pregunta": "¿Cuál de estos factores provoca la mayor cantidad de accidentes de tránsito?",
+    "opciones": [
+      "Calzada resbaladiza",
+      "Giros a la izquierda",
+      "Consumo de alcohol",
+      "Exceso de carga"
+    ],
+    "correcta": 2,
+    "explicacion": "El consumo de alcohol es el principal factor en la causa de accidentes de tránsito. Altera los reflejos, la visión, el juicio y la coordinación del conductor."
+  },
+  {
+    "id": 36,
+    "categoria": "Señales",
+    "pregunta": "¿Qué significa una señal circular con borde rojo y número en el centro?",
+    "opciones": [
+      "Velocidad recomendada",
+      "Velocidad mínima obligatoria",
+      "Velocidad máxima permitida",
+      "Zona escolar"
+    ],
+    "correcta": 2,
+    "explicacion": "Las señales circulares con borde rojo y número indican la velocidad máxima permitida en ese tramo. Son señales de restricción de la categoría reglamentaria."
+  },
+  {
+    "id": 37,
+    "categoria": "Señales",
+    "pregunta": "¿Qué forma tienen las señales de ADVERTENCIA o PELIGRO en Argentina?",
+    "opciones": ["Circular", "Rectangular", "Rombo (diamante)", "Triangular"],
+    "correcta": 2,
+    "explicacion": "Las señales de advertencia o peligro tienen forma de rombo (diamante) con borde negro sobre fondo amarillo en Argentina."
+  },
+  {
+    "id": 38,
+    "categoria": "Señales",
+    "pregunta": "¿Qué significa la señal de STOP (octógono rojo)?",
+    "opciones": [
+      "Reducir velocidad a 20 km/h",
+      "Ceder el paso al que tiene prioridad",
+      "Detención completa obligatoria antes de la línea",
+      "Solo parar si hay tráfico"
+    ],
+    "correcta": 2,
+    "explicacion": "La señal STOP obliga a detener completamente el vehículo antes de la línea de detención, aunque no haya tránsito visible. La parada total es obligatoria."
+  },
+  {
+    "id": 39,
+    "categoria": "Señales",
+    "pregunta": "¿Qué significa la señal triangular invertida con borde rojo (ceda el paso)?",
+    "opciones": [
+      "Parada obligatoria",
+      "Ceder el paso a quien tiene prioridad sin parar obligatoriamente",
+      "Zona de obras",
+      "Fin de prioridad"
+    ],
+    "correcta": 1,
+    "explicacion": "Ceda el paso indica que debés dar prioridad a los vehículos en la vía principal. No exige parada completa, pero sí asegurarte de que no hay peligro antes de avanzar."
+  },
+  {
+    "id": 40,
+    "categoria": "Señales",
+    "pregunta": "¿De qué color son las señales reglamentarias (prohibición/restricción)?",
+    "opciones": ["Amarillas y negras", "Rojas y blancas", "Azules y blancas", "Verdes y blancas"],
+    "correcta": 1,
+    "explicacion": "Las señales reglamentarias son rojas y blancas. Transmiten órdenes de carácter obligatorio (prohibiciones, restricciones, prioridades)."
+  },
+  {
+    "id": 41,
+    "categoria": "Señales",
+    "pregunta": "¿De qué color son las señales informativas en rutas nacionales?",
+    "opciones": ["Amarillas", "Azules", "Verdes", "Naranjas"],
+    "correcta": 2,
+    "explicacion": "Las señales informativas de rutas son verdes. Brindan información sobre distancias, destinos, servicios y características de la vía."
+  },
+  {
+    "id": 42,
+    "categoria": "Señales",
+    "pregunta": "¿De qué color son las señales de obra / señalamiento transitorio?",
+    "opciones": ["Rojas", "Amarillas", "Naranjas", "Azules"],
+    "correcta": 2,
+    "explicacion": "Las señales transitorias (obras en la vía) son de color naranja. Señalizan situaciones temporarias de riesgo o desvíos por trabajos."
+  },
+  {
+    "id": 43,
+    "categoria": "Señales",
+    "pregunta": "¿Qué identifica la 'Cruz de San Andrés' (dos líneas en X) al costado de la ruta?",
+    "opciones": [
+      "Cruce de caminos",
+      "Cruce de vías férreas (paso a nivel)",
+      "Cruce de peatones",
+      "Zona de accidente frecuente"
+    ],
+    "correcta": 1,
+    "explicacion": "La Cruz de San Andrés es una señal preventiva que indica la proximidad de un cruce de vías férreas (paso a nivel). Es obligatorio reducir la velocidad y extremar la precaución."
+  },
+  {
+    "id": 44,
+    "categoria": "Señales",
+    "pregunta": "¿Qué indica una doble línea amarilla o blanca CONTINUA en el centro de la calzada?",
+    "opciones": [
+      "Puedo adelantar con precaución",
+      "No puedo adelantar en ningún sentido",
+      "Puedo adelantar si no viene nadie de frente",
+      "Indica el carril de emergencia"
+    ],
+    "correcta": 1,
+    "explicacion": "La línea doble continua en el centro de la calzada prohíbe el adelantamiento en ambos sentidos. No puede ser traspasada por ningún vehículo."
+  },
+  {
+    "id": 45,
+    "categoria": "Señales",
+    "pregunta": "¿Qué indica la línea discontinua (punteada) en el centro de la calzada?",
+    "opciones": [
+      "No se puede adelantar",
+      "Se puede adelantar si las condiciones son seguras",
+      "Hay que circular por el carril derecho obligatoriamente",
+      "Fin de zona de adelantamiento"
+    ],
+    "correcta": 1,
+    "explicacion": "La línea discontinua (punteada) permite el adelantamiento cuando las condiciones de tránsito y visibilidad lo permiten con seguridad."
+  },
+  {
+    "id": 46,
+    "categoria": "Señales",
+    "pregunta": "¿Qué indica un cordón pintado de color AMARILLO en la acera?",
+    "opciones": [
+      "Estacionamiento reservado para discapacitados",
+      "Prohibido estacionar, pero se puede detener brevemente para cargar/descargar",
+      "Prohibido estacionar y detenerse en todo momento",
+      "Estacionamiento permitido solo de noche"
+    ],
+    "correcta": 1,
+    "explicacion": "El cordón amarillo indica que está prohibido estacionar pero permite la detención breve para ascenso/descenso de personas o carga y descarga (Ley 24.449)."
+  },
+  {
+    "id": 47,
+    "categoria": "Señales",
+    "pregunta": "¿Qué indica una señal con número encerrado en un círculo AZUL?",
+    "opciones": [
+      "Velocidad máxima",
+      "Velocidad mínima obligatoria",
+      "Velocidad recomendada",
+      "Zona escolar"
+    ],
+    "correcta": 1,
+    "explicacion": "Un número dentro de un círculo azul indica velocidad mínima obligatoria. Es obligatorio circular a al menos esa velocidad en ese tramo."
+  },
+  {
+    "id": 48,
+    "categoria": "Señales",
+    "pregunta": "¿Qué indica el semáforo con solo la luz ROJA intermitente?",
+    "opciones": [
+      "El semáforo está roto, ignorarlo",
+      "Precaución: cruce peligroso, detenerse y avanzar solo cuando esté despejado",
+      "Avanzar con precaución sin detenerse",
+      "Solo deben detenerse camiones"
+    ],
+    "correcta": 1,
+    "explicacion": "El rojo intermitente indica un cruce peligroso con semáforo funcionando parcialmente. Es obligatorio detenerse completamente y avanzar solo cuando se verifica que no hay riesgo."
+  },
+  {
+    "id": 49,
+    "categoria": "Señales",
+    "pregunta": "¿Qué significa la señal que muestra una motocicleta tachada?",
+    "opciones": [
+      "Prioridad de ciclomotores",
+      "Prohibición de circular motocicletas en esa vía",
+      "Prohibición de tracción a sangre",
+      "Zona de motos exclusiva"
+    ],
+    "correcta": 1,
+    "explicacion": "La señal circular con borde rojo que muestra una motocicleta tachada indica que está prohibida la circulación de motocicletas en ese tramo."
+  },
+  {
+    "id": 50,
+    "categoria": "Señales",
+    "pregunta": "¿Qué indica la señal de 'Obligación de luces encendidas'?",
+    "opciones": [
+      "Zona de lluvias frecuentes",
+      "Prohibido usar luces altas",
+      "Obligación de circular con luces bajas encendidas",
+      "Solo para camiones de noche"
+    ],
+    "correcta": 2,
+    "explicacion": "La señal de obligación de luces encendidas indica que en ese tramo todos los vehículos deben circular con luces bajas encendidas, independientemente del horario. Es frecuente en túneles y pasos de montaña."
+  },
+  {
+    "id": 51,
+    "categoria": "Semáforos",
+    "pregunta": "¿Qué indica la luz AMARILLA del semáforo?",
+    "opciones": [
+      "Pasar rápido antes del rojo",
+      "Prepararse para arrancar",
+      "Precaución: el semáforo va a cambiar a rojo, debés detenerte si es posible",
+      "Solo para peatones"
+    ],
+    "correcta": 2,
+    "explicacion": "La luz amarilla indica precaución e inminente cambio a rojo. Si podés detenerte con seguridad, debés hacerlo. No habilita acelerar para pasar."
+  },
+  {
+    "id": 52,
+    "categoria": "Semáforos",
+    "pregunta": "¿Se puede doblar a la derecha con luz roja de semáforo en Argentina?",
+    "opciones": [
+      "Sí, siempre",
+      "Solo si hay señal que lo permite explícitamente",
+      "Sí, si no hay peatones",
+      "Solo en zonas industriales"
+    ],
+    "correcta": 1,
+    "explicacion": "En Argentina NO está permitido doblar en rojo salvo que haya una señal específica que lo autorice. La luz roja implica detención total."
+  },
+  {
+    "id": 53,
+    "categoria": "Semáforos",
+    "pregunta": "¿Qué indica la luz VERDE del semáforo?",
+    "opciones": [
+      "Avanzar sin mirar",
+      "Avanzar después de verificar que el cruce esté despejado",
+      "Avanzar solo si no hay peatones",
+      "Avanzar a máxima velocidad"
+    ],
+    "correcta": 1,
+    "explicacion": "La luz verde habilita el avance, pero el conductor sigue obligado a verificar que el cruce esté libre. El semáforo en verde no elimina la obligación de precaución."
+  },
+  {
+    "id": 54,
+    "categoria": "Manejo Seguro",
+    "pregunta": "¿Cuál es la distancia de seguimiento recomendada en ruta?",
+    "opciones": ["30 metros fijos", "50 metros fijos", "100 metros fijos", "La regla de los 2 segundos (o más en condiciones adversas)"],
+    "correcta": 3,
+    "explicacion": "Se recomienda la regla de los 2 segundos: cuando el vehículo delantero pasa un punto fijo, debés tardar al menos 2 segundos en llegar al mismo punto. En lluvia o niebla, al menos 4 segundos."
+  },
+  {
+    "id": 55,
+    "categoria": "Manejo Seguro",
+    "pregunta": "¿Está permitido circular en moto entre dos carriles de tránsito ('colarse')?",
+    "opciones": [
+      "Sí, si el tráfico está detenido",
+      "Sí, si la velocidad es menor a 30 km/h",
+      "No, está prohibido",
+      "Solo en zona urbana"
+    ],
+    "correcta": 2,
+    "explicacion": "Circular entre carriles (splitting) está prohibido en Argentina. Las motos deben ocupar un carril y respetarlo como cualquier otro vehículo."
+  },
+  {
+    "id": 56,
+    "categoria": "Manejo Seguro",
+    "pregunta": "¿Cuántos pasajeros puede transportar una moto 110?",
+    "opciones": [
+      "Ninguno, está prohibido",
+      "Uno, si la moto está habilitada y el pasajero usa casco",
+      "Dos pasajeros además del conductor",
+      "Solo menores de edad con autorización"
+    ],
+    "correcta": 1,
+    "explicacion": "Una moto puede transportar un solo acompañante si la moto está habilitada para ello (asiento y apoyapiés traseros) y el pasajero usa casco homologado. Nunca más de un acompañante."
+  },
+  {
+    "id": 57,
+    "categoria": "Manejo Seguro",
+    "pregunta": "Al cruzar vías de tren, ¿qué debés hacer aunque no haya barreras ni señal luminosa?",
+    "opciones": [
+      "Reducir a 20 km/h y cruzar rápido",
+      "Detenerse completamente, mirar ambos lados y cruzar solo si está libre",
+      "Tocar bocina y cruzar",
+      "Cruzar si no se oye el tren"
+    ],
+    "correcta": 1,
+    "explicacion": "En pasos a nivel siempre debés detenerte, observar en ambas direcciones y cruzar únicamente cuando estés seguro de que no viene ningún tren. Es obligatorio aunque no haya señales activas."
+  },
+  {
+    "id": 58,
+    "categoria": "Manejo Seguro",
+    "pregunta": "¿Está permitido adelantar a un vehículo que se detuvo para ceder el paso a peatones?",
+    "opciones": [
+      "Sí, si se ve que los peatones ya cruzaron",
+      "Sí, por la izquierda siempre",
+      "No, está prohibido sobrepasarlo en ese momento",
+      "Solo si no hay peatones visibles"
+    ],
+    "correcta": 2,
+    "explicacion": "Está prohibido sobrepasar a un vehículo detenido para ceder el paso a peatones. El conductor de atrás no tiene visibilidad completa del cruce y podría arrollar a alguien."
+  },
+  {
+    "id": 59,
+    "categoria": "Manejo Seguro",
+    "pregunta": "Cuando varios motovehículos circulan juntos en grupo, ¿cómo deben hacerlo?",
+    "opciones": [
+      "Uno al lado del otro ocupando todo el carril",
+      "En fila de a uno por el mismo carril",
+      "Intercalados en zigzag entre carriles",
+      "En parejas de dos por carril"
+    ],
+    "correcta": 1,
+    "explicacion": "Cuando varios motovehículos circulan agrupados deben hacerlo en fila de a uno, cada uno dentro de su carril. No pueden circular dos motos en paralelo en el mismo carril."
+  },
+  {
+    "id": 60,
+    "categoria": "Manejo Seguro",
+    "pregunta": "¿Se puede transportar un niño en moto entre el conductor y un adulto acompañante?",
+    "opciones": [
+      "Sí, si el niño tiene casco",
+      "Sí, si no supera el peso total permitido",
+      "No, está prohibido llevar tres personas en una moto",
+      "Solo si el niño tiene más de 5 años"
+    ],
+    "correcta": 2,
+    "explicacion": "Está prohibido transportar tres personas en una moto. La moto solo puede llevar conductor más un acompañante. Nunca tres personas independientemente de la edad o tamaño."
+  },
+  {
+    "id": 61,
+    "categoria": "Manejo Seguro",
+    "pregunta": "Antes de realizar cualquier maniobra (giro, cambio de carril, adelantamiento), ¿qué debés hacer primero?",
+    "opciones": [
+      "Mirar solo el espejo retrovisor",
+      "Advertir la maniobra con antelación suficiente mediante señal luminosa o manual",
+      "Frenar y luego señalizar",
+      "Acelerar para tomar ventaja"
+    ],
+    "correcta": 1,
+    "explicacion": "Cualquier maniobra debe advertirse previamente con señal luminosa (giro) o manual, con suficiente antelación, sin crear riesgo ni afectar la fluidez del tránsito (art. 39 Ley 24.449)."
+  },
+  {
+    "id": 62,
+    "categoria": "Manejo Seguro",
+    "pregunta": "¿Se puede adelantar por la DERECHA a otro vehículo en Argentina?",
+    "opciones": [
+      "Sí, siempre que haya espacio suficiente",
+      "No, el adelantamiento debe realizarse siempre por la izquierda",
+      "Solo en autopistas con carriles diferenciados",
+      "Solo en zonas urbanas"
+    ],
+    "correcta": 1,
+    "explicacion": "El adelantamiento debe realizarse siempre por la izquierda en Argentina. Adelantar por la derecha es una infracción, salvo en situaciones de carriles diferenciados con señalización específica."
+  },
+  {
+    "id": 63,
+    "categoria": "Manejo Seguro",
+    "pregunta": "¿Qué partes del cuerpo del motociclista son más vulnerables en un accidente a velocidades menores de 110 km/h?",
+    "opciones": [
+      "La espalda y la columna",
+      "Las extremidades (brazos y piernas) y la cabeza",
+      "El torso y el abdomen",
+      "Solo la cabeza"
+    ],
+    "correcta": 1,
+    "explicacion": "A velocidades menores a 110 km/h el impacto se concentra principalmente en extremidades (piernas y brazos) y cabeza. Por eso el casco, el calzado y la indumentaria adecuada son esenciales."
+  },
+  {
+    "id": 64,
+    "categoria": "Manejo Seguro",
+    "pregunta": "¿Cuál de estos factores genera las lesiones más graves en el motociclista durante un accidente?",
+    "opciones": [
+      "No tener VTV vigente",
+      "No usar casco",
+      "No tener seguro",
+      "No tener espejos retrovisores"
+    ],
+    "correcta": 1,
+    "explicacion": "El no uso del casco es el factor que más lesiones graves y muertes genera en motociclistas durante un accidente. El casco absorbe el impacto y protege el cráneo."
+  },
+  {
+    "id": 65,
+    "categoria": "Ruta",
+    "pregunta": "En la Ruta Nacional 168 (Entre Ríos – Santa Fe), ¿es obligatorio circular con luces bajas encendidas de día?",
+    "opciones": [
+      "No, solo de noche",
+      "Sí, en todo momento en rutas nacionales",
+      "Solo en zonas de niebla",
+      "Solo en el túnel"
+    ],
+    "correcta": 1,
+    "explicacion": "En rutas nacionales y el acceso al Túnel Subfluvial las motos deben circular con luces bajas encendidas en todo momento (día y noche), como medida de visibilidad activa."
+  },
+  {
+    "id": 66,
+    "categoria": "Ruta",
+    "pregunta": "¿Está permitido adelantar en una curva o en la cima de una loma?",
+    "opciones": [
+      "Sí, si el carril opuesto está libre",
+      "No, está estrictamente prohibido",
+      "Solo si la velocidad es mayor a 80 km/h",
+      "Sí, si es de día y hay buena visibilidad"
+    ],
+    "correcta": 1,
+    "explicacion": "Adelantar en curvas, puentes, cruces o cimas de loma está estrictamente prohibido ya que la visibilidad es reducida y el riesgo de colisión frontal es muy alto."
+  },
+  {
+    "id": 67,
+    "categoria": "Ruta",
+    "pregunta": "¿Por qué carril debe circular una moto en ruta con dos carriles por sentido?",
+    "opciones": [
+      "Puede usar cualquier carril libremente",
+      "Por el carril derecho, usando el izquierdo solo para adelantar",
+      "Solo por el carril izquierdo",
+      "Por el carril central"
+    ],
+    "correcta": 1,
+    "explicacion": "En rutas con múltiples carriles por sentido, los vehículos deben circular por el carril derecho. El carril izquierdo se usa únicamente para adelantar y luego hay que volver al derecho."
+  },
+  {
+    "id": 68,
+    "categoria": "Ruta",
+    "pregunta": "¿Cuál es la velocidad máxima para adelantar en el carril izquierdo de una autopista?",
+    "opciones": ["130 km/h", "140 km/h", "150 km/h", "No hay límite en el carril izquierdo"],
+    "correcta": 0,
+    "explicacion": "Incluso al adelantar en el carril izquierdo de una autopista, la velocidad máxima es 130 km/h. El límite de la autopista aplica en todos los carriles."
+  },
+  {
+    "id": 69,
+    "categoria": "Ruta",
+    "pregunta": "¿Está permitido realizar el giro en U en una avenida?",
+    "opciones": [
+      "Sí, siempre que no haya tráfico",
+      "No, el giro en U está prohibido en avenidas",
+      "Solo si hay señal que lo permita",
+      "Solo de noche"
+    ],
+    "correcta": 1,
+    "explicacion": "El giro en U está prohibido en avenidas según el art. 43 de la Ley 24.449. También está prohibido el giro a la izquierda en avenidas salvo señalización que lo permita."
+  },
+  {
+    "id": 70,
+    "categoria": "Infracciones",
+    "pregunta": "¿Qué es una infracción de tránsito?",
+    "opciones": [
+      "Solo las faltas que causen accidentes",
+      "Toda acción u omisión contraria a las normas de tránsito",
+      "Solo exceder la velocidad máxima",
+      "Solo las que detectan radares"
+    ],
+    "correcta": 1,
+    "explicacion": "Una infracción es cualquier acción u omisión que contravenga las normas de tránsito, independientemente de si causa o no un accidente."
+  },
+  {
+    "id": 71,
+    "categoria": "Infracciones",
+    "pregunta": "¿Qué consecuencia puede tener circular sin seguro obligatorio?",
+    "opciones": [
+      "Solo una advertencia verbal",
+      "Multa leve",
+      "Secuestro del vehículo y multa grave",
+      "Solo tiene consecuencias si hay accidente"
+    ],
+    "correcta": 2,
+    "explicacion": "Circular sin seguro obligatorio (SORC) es una infracción grave que puede resultar en secuestro del vehículo, multa, y responsabilidad civil total en caso de accidente."
+  },
+  {
+    "id": 72,
+    "categoria": "Infracciones",
+    "pregunta": "¿Cuál de estas infracciones se considera MÁS GRAVE?",
+    "opciones": [
+      "No señalizar una maniobra",
+      "Estacionar en lugar indebido",
+      "Darse a la fuga tras un accidente",
+      "No tener VTV"
+    ],
+    "correcta": 2,
+    "explicacion": "Darse a la fuga luego de participar en un accidente es la infracción más grave de las opciones. Conlleva sanciones penales además de las administrativas de tránsito."
+  },
+  {
+    "id": 73,
+    "categoria": "Infracciones",
+    "pregunta": "Si un vehículo no reúne las condiciones de seguridad reglamentarias, ¿qué puede hacer la autoridad?",
+    "opciones": [
+      "Solo labrar un acta de infracción",
+      "Retener el vehículo y remitirlo al corralón",
+      "Llevar el vehículo a un taller obligatoriamente",
+      "Solo notificar al propietario"
+    ],
+    "correcta": 1,
+    "explicacion": "La autoridad de control está facultada para retener el vehículo que no reúne las condiciones de seguridad y remitirlo al depósito o corralón municipal (art. 70 Ley 24.449)."
+  },
+  {
+    "id": 74,
+    "categoria": "Infracciones",
+    "pregunta": "¿Quién paga la grúa cuando el vehículo es remitido al corralón por una infracción?",
+    "opciones": [
+      "La municipalidad",
+      "El seguro del vehículo",
+      "El infractor",
+      "El Estado nacional"
+    ],
+    "correcta": 2,
+    "explicacion": "El costo de la grúa y del depósito corren por cuenta del infractor. No es responsabilidad del municipio ni del seguro cuando el secuestro se debe a una infracción propia."
+  },
+  {
+    "id": 75,
+    "categoria": "Infracciones",
+    "pregunta": "¿Se le puede retener la licencia a un conductor con alcoholemia positiva?",
+    "opciones": [
+      "No, la licencia nunca se puede retener",
+      "Solo si la alcoholemia supera 1,0 g/l",
+      "Sí, se puede retener preventivamente",
+      "Solo si causó un accidente"
+    ],
+    "correcta": 2,
+    "explicacion": "Sí, la licencia puede ser retenida preventivamente en casos de alcoholemia positiva, así como también por registro vencido, fuga de accidente, etc."
+  },
+  {
+    "id": 76,
+    "categoria": "Infracciones",
+    "pregunta": "¿Se puede retener la licencia a un conductor porque está vencida?",
+    "opciones": [
+      "No, la licencia nunca se puede retener",
+      "Sí",
+      "Solo si además cometió otra infracción",
+      "Solo si el vencimiento es mayor a 30 días"
+    ],
+    "correcta": 1,
+    "explicacion": "Sí. La licencia de conducir vencida es motivo de retención. La autoridad de tránsito puede labrar el acta y retener el documento."
+  },
+  {
+    "id": 77,
+    "categoria": "Infracciones",
+    "pregunta": "¿Ante un control de tránsito, podés negarte a detenerte o a someterte al test de alcoholemia?",
+    "opciones": [
+      "Sí, es un derecho constitucional",
+      "Solo podés negarte al test de alcoholemia",
+      "No, es deber de todo conductor sujetarse a los controles autorizados",
+      "Solo si ya cumpliste todos los requisitos de documentación"
+    ],
+    "correcta": 2,
+    "explicacion": "No podés negarte. Es obligación de todo conductor detenerse ante controles y someterse a los tests que determine la autoridad (art. 48 Ley 24.449)."
+  },
+  {
+    "id": 78,
+    "categoria": "Infracciones",
+    "pregunta": "¿Ante un control de tránsito, qué debe presentar el conductor?",
+    "opciones": [
+      "Solo el DNI",
+      "La licencia de conducir y demás documentación exigible al solo requerimiento de la autoridad",
+      "Solo si la autoridad pertenece a su localidad",
+      "Solo la documentación del vehículo"
+    ],
+    "correcta": 1,
+    "explicacion": "Al solo requerimiento de la autoridad competente, el conductor debe presentar la licencia y toda la documentación exigible (cédula, seguro, VTV). Obligatorio sin importar la jurisdicción del control."
+  },
+  {
+    "id": 79,
+    "categoria": "Licencias",
+    "pregunta": "¿Qué categoría de licencia se necesita para conducir una moto de hasta 50cc?",
+    "opciones": ["Categoría A1", "Categoría A2", "Categoría A", "Categoría B"],
+    "correcta": 0,
+    "explicacion": "La categoría A1 habilita para motos de hasta 50cc (ciclomotores). Para motos de más de 50cc y hasta 150cc como la moto 110 se requiere categoría A2."
+  },
+  {
+    "id": 80,
+    "categoria": "Licencias",
+    "pregunta": "¿Qué edad mínima se requiere para conducir una moto 110 (50cc a 150cc)?",
+    "opciones": ["16 años", "17 años", "18 años", "21 años"],
+    "correcta": 1,
+    "explicacion": "La edad mínima para conducir motocicletas de entre 50cc y 150cc es de 17 años según el art. 11 de la Ley 24.449."
+  },
+  {
+    "id": 81,
+    "categoria": "Licencias",
+    "pregunta": "¿Qué vehículos habilita la licencia categoría B?",
+    "opciones": [
+      "Motos y ciclomotores",
+      "Automóviles y camionetas con acoplado de hasta 750 kg",
+      "Camiones sin acoplado",
+      "Transporte público de pasajeros"
+    ],
+    "correcta": 1,
+    "explicacion": "La categoría B habilita para automóviles y camionetas con acoplado de hasta 750 kg de peso o casa rodante (art. 16 Ley 24.449)."
+  },
+  {
+    "id": 82,
+    "categoria": "Licencias",
+    "pregunta": "¿A qué edad mínima se puede conducir ciclomotores (hasta 50cc)?",
+    "opciones": ["14 años", "16 años (sin pasajero)", "17 años", "18 años"],
+    "correcta": 1,
+    "explicacion": "Los ciclomotores de hasta 50cc pueden ser conducidos a partir de los 16 años, pero sin llevar pasajero (art. 11 y 16 Ley 24.449)."
+  },
+  {
+    "id": 83,
+    "categoria": "Definiciones",
+    "pregunta": "¿Qué es una motocicleta según la Ley 24.449?",
+    "opciones": [
+      "Todo vehículo de dos ruedas con o sin motor",
+      "Todo vehículo de dos ruedas con motor de más de 50cc que puede superar 50 km/h",
+      "Todo vehículo de dos ruedas con motor de hasta 50cc",
+      "Solo las motos de más de 250cc"
+    ],
+    "correcta": 1,
+    "explicacion": "La Ley 24.449 define motocicleta como todo vehículo de dos ruedas con motor a tracción propia de más de 50cc y que puede desarrollar velocidades superiores a 50 km/h (art. 5)."
+  },
+  {
+    "id": 84,
+    "categoria": "Definiciones",
+    "pregunta": "¿En qué se diferencia una semiautopista de una autopista?",
+    "opciones": [
+      "La semiautopista tiene menos carriles",
+      "La semiautopista tiene cruces a nivel con otras calles o ferrocarriles",
+      "La semiautopista es solo para camiones",
+      "La semiautopista tiene una velocidad máxima menor"
+    ],
+    "correcta": 1,
+    "explicacion": "La semiautopista es similar a la autopista pero admite cruces a nivel con otras calles o ferrocarriles. La autopista no tiene ningún cruce a nivel (art. 5 Ley 24.449)."
+  },
+  {
+    "id": 85,
+    "categoria": "Definiciones",
+    "pregunta": "¿Cuál es la diferencia entre un vehículo DETENIDO y uno ESTACIONADO?",
+    "opciones": [
+      "No hay diferencia, son lo mismo",
+      "Detenido: conductor en su puesto por circunstancias del tránsito. Estacionado: detenido más tiempo del necesario o con conductor fuera",
+      "Detenido tiene motor apagado, estacionado con motor encendido",
+      "Detenido es en calle, estacionado es en playa"
+    ],
+    "correcta": 1,
+    "explicacion": "Vehículo detenido: para la marcha por circunstancias del tránsito o para ascenso/descenso, con conductor en su puesto. Vehículo estacionado: permanece detenido más tiempo del necesario o con el conductor fuera (art. 5 Ley 24.449)."
+  }
+]
